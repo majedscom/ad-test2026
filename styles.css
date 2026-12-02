@@ -1,0 +1,41 @@
+body {
+  font-family: "Segoe UI", Tahoma, "Geeza Pro", "Noto Sans Arabic", sans-serif;
+  line-height: 1.6;
+}
+
+.ad-card {
+  box-sizing: border-box;
+  max-width: 320px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.ad-card img {
+  width: 100%;
+}
+
+.ad-price {
+  font-weight: bold;
+}
+
+.ad-city {
+  color: #444;
+}
+
+.ad-contact {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2a6f97;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.ad-contact:focus-visible {
+  outline: 3px solid #1d3557;
+  outline-offset: 2px;
+}
