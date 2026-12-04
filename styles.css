@@ -5,33 +5,33 @@ body {
   padding: 16px;
 }
 
-.ad-card {
+.listing-card {
   box-sizing: border-box;
   padding: 16px;
   border: 1px solid #ddd;
   border-radius: 12px;
 }
 
-.ad-card img {
+.listing-card img {
   display: block;
   width: 100%;
 }
 
-.ad-title {
+.listing-title {
   margin: 12px 0 4px;
 }
 
-.ad-price {
+.listing-price {
   margin: 4px 0;
   font-weight: bold;
 }
 
-.ad-city {
+.listing-city {
   margin: 4px 0;
   color: #444;
 }
 
-.ad-contact {
+.listing-contact {
   margin-top: 12px;
   padding: 10px 16px;
   border: none;
@@ -44,13 +44,13 @@ body {
   font-weight: bold;
 }
 
-.ad-contact:focus-visible {
+.listing-contact:focus-visible {
   outline: 3px solid #1d3557;
   outline-offset: 2px;
 }
 
 @media (min-width: 432px) {
-  .ad-card {
+  .listing-card {
     max-width: 400px;
     margin-inline: auto;
   }
