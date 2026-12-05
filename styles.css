@@ -50,6 +50,11 @@ body {
 }
 
 @media (min-width: 432px) {
+  h1 {
+    max-width: 400px;
+    margin-inline: auto;
+  }
+
   .listing-card {
     max-width: 400px;
     margin-inline: auto;
