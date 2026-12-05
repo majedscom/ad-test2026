@@ -19,6 +19,7 @@ body {
 
 .listing-title {
   margin: 12px 0 4px;
+  color: #2a6f97;
 }
 
 .listing-price {
@@ -36,7 +37,7 @@ body {
   padding: 10px 16px;
   border: none;
   border-radius: 8px;
-  background-color: #795548;
+  background-color: #006c35;
   color: #fff;
   cursor: pointer;
   font-family: inherit;
