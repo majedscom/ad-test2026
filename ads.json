@@ -1,0 +1,30 @@
+[
+  {
+    "title": "دراجة هوائية مستعملة",
+    "price": "450 ريال",
+    "city": "الرياض",
+    "image": "images/bicycle.svg",
+    "alt": "دراجة هوائية مستعملة"
+  },
+  {
+    "title": "كرسي مكتب",
+    "price": "200 ريال",
+    "city": "جدة",
+    "image": "images/office-chair.svg",
+    "alt": "كرسي مكتب"
+  },
+  {
+    "title": "جوال مستعمل",
+    "price": "900 ريال",
+    "city": "الدمام",
+    "image": "images/phone.svg",
+    "alt": "جوال مستعمل"
+  },
+  {
+    "title": "طاولة طعام",
+    "price": "650 ريال",
+    "city": "مكة",
+    "image": "images/dining-table.svg",
+    "alt": "طاولة طعام"
+  }
+]
