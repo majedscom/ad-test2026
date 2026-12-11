@@ -100,3 +100,28 @@ h1 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.search-box {
+  margin-bottom: 16px;
+}
+
+.search-box label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.search-box input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.search-box input:focus-visible {
+  outline: 3px solid #1d3557;
+  outline-offset: 2px;
+}
