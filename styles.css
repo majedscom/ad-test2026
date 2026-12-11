@@ -48,6 +48,10 @@ h1 {
   font-weight: bold;
 }
 
+.listing-contact:hover {
+  background-color: #00552a;
+}
+
 .listing-contact:focus-visible {
   outline: 3px solid #1d3557;
   outline-offset: 2px;
