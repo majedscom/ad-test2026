@@ -34,6 +34,21 @@ function showError(grid) {
   grid.replaceChildren(message);
 }
 
+function renderAds(grid, ads) {
+  if (ads.length === 0) {
+    const message = document.createElement('p');
+    message.textContent = 'لا توجد إعلانات مطابقة';
+    grid.replaceChildren(message);
+    return;
+  }
+  grid.replaceChildren(...ads.map(createCard));
+}
+
+function filterAds(ads, query) {
+  const text = query.trim().toLowerCase();
+  return ads.filter((ad) => ad.title.toLowerCase().includes(text));
+}
+
 async function loadAds() {
   const grid = document.querySelector('.listing-grid');
   if (!grid) {
@@ -49,7 +64,14 @@ async function loadAds() {
     if (!Array.isArray(ads)) {
       throw new Error('ads.json must contain an array');
     }
-    grid.replaceChildren(...ads.map(createCard));
+    renderAds(grid, ads);
+
+    const searchInput = document.querySelector('#search-input');
+    if (searchInput) {
+      searchInput.addEventListener('input', () => {
+        renderAds(grid, filterAds(ads, searchInput.value));
+      });
+    }
   } catch (error) {
     console.error(error);
     showError(grid);
